@@ -25,5 +25,6 @@ Hamza Yusuf's teaching on the diseases of the heart and their cures, based on Im
 - edition: 2nd Edition, translated by T.J. Winter
 - isbn: 978-1911141358
 - link: https://github.com/yahya-s9/deen/tree/main/Tazkiyah/ghazali_disciplining_the_soul
+- guide: https://bookclub.zaytuna.edu/courses/breaking-two-desires
 
 How good character is acquired and the sicknesses of the heart are cured, and how the desires of the stomach and of sex are brought to a middle way.
