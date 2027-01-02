@@ -1,5 +1,6 @@
 ---
 arabic: تعلّم الآلة
+row: 2
 ---
 
 ## How to Scale Your Model

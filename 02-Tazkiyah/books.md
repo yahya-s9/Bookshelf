@@ -2,6 +2,7 @@
 title: Tazkiyah
 arabic: تزكية النفس
 bookend: brass
+row: 1
 ---
 
 ## Purification of the Heart

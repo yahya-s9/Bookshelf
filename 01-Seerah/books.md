@@ -1,6 +1,7 @@
 ---
 title: Seerah
 arabic: السيرة النبوية
+row: 1
 ---
 
 ## The Life of the Prophet ﷺ
