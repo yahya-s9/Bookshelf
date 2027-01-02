@@ -15,6 +15,17 @@ bookend: brass
 
 Hamza Yusuf's teaching on the diseases of the heart and their cures, based on Imam Mawlud's poem Matharat al-Qulub.
 
+## The Names
+- author: Mikaeel Smith
+- authorArabic: ميكائيل سميث
+- subtitle: Knowing Allah through His Beautiful Names
+- arabic: الأسماء الحسنى
+- cover: saffron
+- edition: Lecture Series, Qalam Institute
+- link: https://github.com/yahya-s9/deen/tree/main/Tazkiyah/mikaeel_smith_the_names
+
+Mikaeel Smith's classes on the names of Allah, taking a name or a pair of names at a time and what each one means for the heart and for daily life.
+
 ## On Disciplining the Soul & On Breaking the Two Desires
 - author: Abu Hamid al-Ghazali
 - authorArabic: أبو حامد الغزالي
